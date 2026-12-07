@@ -1,0 +1,6 @@
+# Fragmento anadido al final de /etc/ssh/sshd_config
+Match Group sftpusers
+    ChrootDirectory /var/www
+    ForceCommand internal-sftp
+    AllowTcpForwarding no
+    X11Forwarding no
